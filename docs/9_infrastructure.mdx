@@ -1,0 +1,123 @@
+---
+sidebar_position: 9
+title: Infrastructure
+---
+
+import {StatGrid, ServerCards, Steps} from '@site/src/components/Infra';
+
+# Infrastructure
+
+The minimum infrastructure needed to run Sunbird Aurora: what servers you need, how big they are, and which accounts and services to have ready before you start.
+
+<StatGrid
+  items={[
+    {value: '11', label: 'Servers'},
+    {value: '22', label: 'vCPU'},
+    {value: '80 GB', label: 'RAM'},
+    {value: '1 TB', label: 'Storage'},
+  ]}
+/>
+
+---
+
+### How it works
+
+Running Aurora takes three steps.
+
+<Steps
+  steps={[
+    {
+      title: 'Provision the servers',
+      text: 'Set up the application servers, web app server and database described below, on AWS or any other cloud provider.',
+    },
+    {
+      title: 'Set up accounts and services',
+      text: 'Have your domain, SSL certificate, object storage, email and SMS services ready.',
+    },
+    {
+      title: 'Deploy Aurora',
+      text: 'Install Aurora on the servers and connect it to your accounts and services.',
+    },
+  ]}
+/>
+
+---
+
+### Minimum infrastructure
+
+<ServerCards
+  servers={[
+    {
+      icon: '🖥️',
+      name: 'Application servers',
+      role: "Run Aurora's backend services",
+      count: 9,
+      specs: [
+        {label: 'vCPU', value: '2'},
+        {label: 'RAM', value: '8 GB'},
+        {label: 'Storage', value: '100 GB'},
+        {label: 'AWS type', value: 't3a.large'},
+      ],
+    },
+    {
+      icon: '🌐',
+      name: 'Web app server',
+      role: 'Serves the learner, instructor and admin portals',
+      count: 1,
+      specs: [
+        {label: 'vCPU', value: '2'},
+        {label: 'RAM', value: '4 GB'},
+        {label: 'AWS type', value: 'c6i.large'},
+      ],
+    },
+    {
+      icon: '🗄️',
+      name: 'Database',
+      role: 'PostgreSQL, as a managed service',
+      count: 1,
+      specs: [
+        {label: 'vCPU', value: '2'},
+        {label: 'RAM', value: '4 GB'},
+        {label: 'Storage', value: '100 GB SSD'},
+        {label: 'AWS type', value: 'RDS db.t3.medium'},
+      ],
+    },
+  ]}
+/>
+
+| Resource | Requirement |
+|---|---|
+| Application servers | 9 × (2 vCPU, 8 GB RAM, 100 GB storage) |
+| Web app server | 1 × (2 vCPU, 4 GB RAM) |
+| Database | 1 × PostgreSQL (2 vCPU, 4 GB RAM, 100 GB SSD) |
+| Operating system | Linux |
+| **Total vCPU** | **22** |
+| **Total RAM** | **80 GB** |
+| **Total storage** | **1 TB** |
+
+:::tip Any cloud
+AWS instance types are shown for reference. Servers of the same size on any cloud provider will work.
+:::
+
+:::info Minimum requirements
+These figures are the minimum for running Aurora. Programmes with more learners need more capacity.
+:::
+
+---
+
+### What you need before installing
+
+| Requirement | Used for |
+|---|---|
+| **A cloud account** (AWS or another cloud provider) | Hosting the servers above |
+| **A domain name** | The web address of your portals |
+| **An SSL certificate** | Secure (HTTPS) access to the portals |
+| **Object storage** (for example Amazon S3) | Uploaded files, images and media |
+| **An email (SMTP) service** | Login details, password resets and notifications |
+| **An SMS provider** (AWS SNS, Twilio or MSG91) | OTPs for sign-up and password reset |
+| **Zoom** *(optional)* | Automatic attendance for online sessions |
+| **Firebase Cloud Messaging** *(optional)* | Push notifications to the mobile app |
+
+:::note
+See [Integrations](./8_integrations.md) for every external system Aurora works with.
+:::

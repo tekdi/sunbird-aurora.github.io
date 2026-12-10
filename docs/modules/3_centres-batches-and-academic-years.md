@@ -83,6 +83,6 @@ Programmes can add their own statuses (for example *completed* or *placed*).
 | Academic years used | Yes |
 
 :::info To confirm
-- **Automatic yearly cycles** (next year set up in advance, with an overlap period) are on the [roadmap](../9_roadmap.md) for the Next phase. In v1, academic years are created by an admin.
+- **Automatic yearly cycles** (next year set up in advance, with an overlap period) are on the [roadmap](../10_roadmap.md) for the Next phase. In v1, academic years are created by an admin.
 - **Batch capacity:** whether batches have a maximum size and automatic assignment.
 :::

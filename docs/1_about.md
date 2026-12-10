@@ -55,10 +55,11 @@ This documentation uses the words in the header row.
 | [Configuration Catalogue](./6_configuration-catalogue.md) | Every setting an organisation can change |
 | [Non-Functional Requirements](./7_non-functional-requirements.md) | Security, multi-tenancy, scale, offline use and languages |
 | [Integrations](./8_integrations.md) | External systems Aurora works with |
-| [Roadmap](./9_roadmap.md) | What comes after version 1 |
-| [Open Questions](./10_open-questions.md) | Points still to be confirmed |
-| [Glossary](./11_glossary.md) | Terms used across the documentation |
+| [Infrastructure](./9_infrastructure.mdx) | Servers and services needed to run Aurora |
+| [Roadmap](./10_roadmap.md) | What comes after version 1 |
+| [Open Questions](./11_open-questions.md) | Points still to be confirmed |
+| [Glossary](./12_glossary.md) | Terms used across the documentation |
 
 :::info To confirm
-Boxes like this one mark product decisions that are still open. Each one states the proposed default. The full list is in [Open Questions](./10_open-questions.md).
+Boxes like this one mark product decisions that are still open. Each one states the proposed default. The full list is in [Open Questions](./11_open-questions.md).
 :::
