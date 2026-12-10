@@ -56,7 +56,6 @@ This documentation uses the words in the header row.
 | [Non-Functional Requirements](./7_non-functional-requirements.md) | Security, multi-tenancy, scale, offline use and languages |
 | [Integrations](./8_integrations.md) | External systems Aurora works with |
 | [Infrastructure](./9_infrastructure.mdx) | Servers and services needed to run Aurora |
-| [Roadmap](./10_roadmap.md) | What comes after version 1 |
 | [Open Questions](./11_open-questions.md) | Points still to be confirmed |
 | [Glossary](./12_glossary.md) | Terms used across the documentation |
 

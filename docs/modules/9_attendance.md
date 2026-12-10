@@ -26,15 +26,18 @@ Daily attendance is worked out from session attendance using the programme's rul
 
 - The instructor opens a session (or a batch and date) and sees the learner list.
 - They mark each learner, or mark everyone present and change the exceptions.
-- **Attendance values:** present, absent. Instructors' own attendance can also use on leave and half day, if the programme records it.
+- **Attendance values:** present, absent. If the programme records instructors' own attendance (off by default), it can also use on leave and half day.
+- Instructors do not have to mark every session. They must mark at least the minimum number of sessions a day that the programme sets (one by default). Learners in unmarked sessions are not counted absent for those sessions.
 - Optional: a remark, the location (latitude and longitude) and a photo.
 
 ### 3. Automatic capture for online sessions
 
 1. After an online session ends, Aurora fetches the participant list from the meeting provider.
-2. It matches participants to learners by email or name.
+2. It matches participants to learners (proposed: by email or name; see To confirm).
 3. Matched learners are marked present. Learners in the session's batches who did not join are marked absent.
-4. The instructor can review and correct the result.
+4. The instructor can review and correct the result later, within the correction window.
+
+Automatic capture works only for meetings created under the organisation's connected account with a supported provider. A link from any other account, even with the same provider, is not captured, and attendance for that session must be marked by hand.
 
 ### 4. Corrections
 
@@ -46,6 +49,7 @@ Daily attendance is worked out from session attendance using the programme's rul
 
 - Per learner: attendance percentage over a period, with a calendar view.
 - Per batch and centre: daily attendance, trends, and learners with low attendance.
+- Dashboards show daily attendance (combined across the day's sessions) by default. Users can open the session-by-session view when they need it.
 - Attendance bands for highlighting: low, average and high, with thresholds set per programme.
 
 ## Workflow: from session to daily attendance
@@ -63,6 +67,8 @@ Daily attendance is worked out from session attendance using the programme's rul
 - One attendance record per learner, per session (or per batch and day). Marking again updates the record.
 - Changes outside the correction window are refused by the platform, not just hidden in the app.
 - Attendance is only marked for learners who are members of the session's batches.
+- At least the programme's minimum number of sessions must be marked each day (one by default). Marking more is optional.
+- Instructors' own attendance is not recorded unless the programme turns it on. Organisations that already track staff attendance in an HR system usually leave it off.
 - Every change records who made it and when.
 
 ## Configuration
@@ -72,12 +78,14 @@ Daily attendance is worked out from session attendance using the programme's rul
 | Daily attendance rule | Present in any session = present for the day |
 | Correction window | 15 days |
 | Allowed values for learners | Present, Absent |
-| Allowed values for instructors' own attendance | Present, On leave, Half day |
+| Minimum sessions to mark per day | 1 |
+| Record instructors' own attendance | Off |
+| Allowed values for instructors' own attendance (when on) | Present, On leave, Half day |
 | Capture location and photo | Off |
-| Automatic online attendance | On, for supported providers |
+| Automatic online attendance | On, for meetings created under the organisation's connected provider account |
 | Attendance bands | Low below 33%, high above 66% |
 
 :::info To confirm
 - **Minimum time in an online session** to count as present (for example 50% of its length): proposed as a programme setting, off by default.
-- **Instructor self-attendance:** whether v1 records instructors' own attendance.
+- **Matching participants to learners:** how online participants are matched to learners (email, name or a meeting registration link) needs confirming.
 :::

@@ -27,4 +27,4 @@ Product decisions still to be confirmed. Each has a proposed default, which this
 | Q16 | Google Meet automatic attendance, and creating meeting links from Aurora? | Not in v1 | [Sessions and Scheduling](./modules/7_sessions-and-scheduling.md) |
 | Q17 | What volumes has Aurora been tested for? | To be measured before v1 | [Non-Functional Requirements](./7_non-functional-requirements.md#performance-and-scale) |
 | Q18 | Which open-source licence does Aurora use? | To be decided | [Non-Functional Requirements](./7_non-functional-requirements.md#openness-and-deployment) |
-| Q19 | Are surveys, observations and the project-based curriculum planner in v1? | Not in v1; listed under ideas to discuss | [Roadmap](./10_roadmap.md) |
+| Q19 | Are surveys, observations and the project-based curriculum planner in v1? | Not in v1; an idea to discuss | — |

@@ -54,6 +54,8 @@ Everything an organisation can change without writing code. The **Level** column
 | Daily attendance rule | Programme | Present in any session = present for the day | [Attendance](./modules/9_attendance.md) |
 | Correction window | Programme | 15 days | [Attendance](./modules/9_attendance.md#4-corrections) |
 | Allowed attendance values | Programme | Present, Absent | [Attendance](./modules/9_attendance.md) |
+| Minimum sessions to mark per day | Programme | 1 | [Attendance](./modules/9_attendance.md) |
+| Record instructors' own attendance | Programme | Off | [Attendance](./modules/9_attendance.md) |
 | Capture location and photo | Programme | Off | [Attendance](./modules/9_attendance.md) |
 | Attendance bands | Programme | Low below 33%, high above 66% | [Attendance](./modules/9_attendance.md) |
 | Automatic online attendance | Programme | On | [Attendance](./modules/9_attendance.md#3-automatic-capture-for-online-sessions) |

@@ -19,7 +19,7 @@ Aurora has a learner web portal and mobile app, an instructor portal and an admi
 - **Explore:** browse and search published content with the organisation's category filters.
 - **Course page:** the course outline, progress per unit and lesson, and a continue button that resumes where the learner left off.
 - **Player:** plays every supported content type and assessments in one consistent player.
-- **Timetable:** upcoming online and in-person sessions for the learner's batches, with a join link for online sessions.
+- **Timetable:** upcoming online and in-person sessions for the learner's batches, with a join link for online sessions. Each session shows its learning-plan topics and the resources to open before and after it.
 - **Progress and certificates:** progress per course, certificates to view and download.
 - **Notifications:** an in-app list, with unread count.
 - **Profile:** profile details, change password, language choice.
@@ -33,6 +33,7 @@ Aurora has a learner web portal and mobile app, an instructor portal and an admi
 :::info To confirm
 - **Mobile app:** the version 1 Android app, and whether content can be **downloaded for offline playback** in v1, need confirming. The proposed v1 scope is an Android app that wraps the learner portal, with offline progress sync. Full offline playback would follow.
 - **iOS app:** an idea to discuss, not in any plan.
+- **Help and support:** a page where learners raise a query, follow its status and exchange replies with the support team. An idea to discuss, not in any plan.
 :::
 
 ## Instructor portal
@@ -49,6 +50,7 @@ Aurora has a learner web portal and mobile app, an instructor portal and an admi
 - **Learning plan:** follow and mark topics complete (see [Learning Plan](./8_learning-plan.md)).
 - **Assessments:** before-and-after tests, offline score entry and approval.
 - **Learner details:** each learner's attendance, progress and scores.
+- **Registration approvals:** for leads, a list of pending registrations in their area to approve or reject, with counts of registered, approved and rejected people (see [Users, Registration and Access](./2_users-registration-and-access.md#5-registration-approval)).
 - **Centre Head views:** instructors and centres they manage, with roll-ups across all their centres.
 
 ## Admin portal
@@ -58,7 +60,7 @@ Aurora has a learner web portal and mobile app, an instructor portal and an admi
 ### Features
 
 - **Programmes and configuration:** see [Programmes and Configuration](./1_programmes-and-configuration.md).
-- **People:** one page per role to search, add, edit, deactivate and map users within the admin's area.
+- **People:** one page per role to search, add, edit, deactivate and map users within the admin's area, and to approve or reject pending registrations.
 - **Centres and batches:** create and manage the structure.
 - **Location lists:** manage the places at each location level.
 - **Academic years:** create years and switch between them.

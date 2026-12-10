@@ -15,7 +15,7 @@ Creators build question banks, quizzes and tests. Learners take them online or o
 
 ### 1. Question bank
 
-- Create questions with several question types, including multiple choice (single and multiple answer) and short answer.
+- Create questions with several question types: multiple choice (single and multiple answer), match the following, arrange in sequence, short answer and subjective (long answer).
 - Organise questions into question sets with sections.
 - Set marks per question.
 - Tag questions and sets with the organisation's categories.
@@ -73,5 +73,6 @@ Creators build question banks, quizzes and tests. Learners take them online or o
 
 :::info To confirm
 - **Automatic (AI) evaluation in v1:** whether automatic evaluation of answer sheets is part of v1, or offered as an optional add-on.
-- **Grader role:** a separate grader role is on the [roadmap](../10_roadmap.md).
+- **Grader role:** a separate grader role is planned after version 1.
+- **Question types:** confirm the full v1 list against the question-set editor, in particular match the following and arrange in sequence.
 :::

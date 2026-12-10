@@ -45,6 +45,7 @@ Aurora sends messages by SMS, email, push notification and in-app notification, 
 | Session scheduled, changed or cancelled | Push, In-app |
 | Certificate issued | Email, Push, In-app |
 | Registration approved | SMS, Email |
+| Registration rejected | SMS, Email |
 
 ## Business rules
 
@@ -63,5 +64,5 @@ Aurora sends messages by SMS, email, push notification and in-app notification, 
 
 :::info To confirm
 - **Templates per programme:** whether each programme can override the organisation's templates (proposed default).
-- **WhatsApp** as a channel is on the [roadmap](../10_roadmap.md) for the Later phase.
+- **WhatsApp** as a channel is planned after version 1.
 :::

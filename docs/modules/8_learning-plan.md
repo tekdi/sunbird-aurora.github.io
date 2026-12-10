@@ -9,7 +9,7 @@ A learning plan sets out the topics a batch should cover for a subject or skill.
 
 ## Overview
 
-**Who uses it:** Content Creators and Admins create plans. Instructors and Centre Heads follow them. Admins track coverage.
+**Who uses it:** Content Creators and Admins create plans in the admin portal. Instructors and Centre Heads follow them. Learners see the planned topics in their timetable. Admins track coverage.
 
 ## Features
 
@@ -22,6 +22,8 @@ A learning plan sets out the topics a batch should cover for a subject or skill.
 
 ### 2. Following a plan
 
+- Plans are matched to batches through the content categories (for example curriculum, level, language and subject).
+- A centre can carry a category value, such as the curriculum it follows. Every batch in that centre then gets the matching plan for each of its subjects.
 - When a batch is created with a subject and level, the matching plan is linked to it.
 - Instructors see the plan for each of their batches, with progress.
 - When scheduling a session, the instructor adds topics from the plan to it.
@@ -37,7 +39,4 @@ A learning plan sets out the topics a batch should cover for a subject or skill.
 - Marking a topic complete applies to one batch only.
 - Topics can be marked complete out of order.
 - A plan can be updated during the year. Completion already recorded is kept.
-
-:::info To confirm
-- Which apps create plans: the admin portal (proposed default), the workspace, or both.
-:::
+- Once a sub-topic is marked complete for a batch, it is locked: it can no longer be edited or removed from the plan.
