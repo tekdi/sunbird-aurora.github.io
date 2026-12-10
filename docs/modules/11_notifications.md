@@ -63,5 +63,5 @@ Aurora sends messages by SMS, email, push notification and in-app notification, 
 
 :::info To confirm
 - **Templates per programme:** whether each programme can override the organisation's templates (proposed default).
-- **WhatsApp** as a channel is on the [roadmap](../9_roadmap.md) for the Later phase.
+- **WhatsApp** as a channel is on the [roadmap](../10_roadmap.md) for the Later phase.
 :::

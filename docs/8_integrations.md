@@ -27,4 +27,4 @@ Aurora is built on Sunbird building blocks and works with common external servic
 
 ## Adding more integrations
 
-Integration with other platforms and services is on the [roadmap](./9_roadmap.md), together with documented APIs and integration guides.
+Integration with other platforms and services is on the [roadmap](./10_roadmap.md), together with documented APIs and integration guides.

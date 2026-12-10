@@ -73,5 +73,5 @@ Creators build question banks, quizzes and tests. Learners take them online or o
 
 :::info To confirm
 - **Automatic (AI) evaluation in v1:** whether automatic evaluation of answer sheets is part of v1, or offered as an optional add-on.
-- **Grader role:** a separate grader role is on the [roadmap](../9_roadmap.md).
+- **Grader role:** a separate grader role is on the [roadmap](../10_roadmap.md).
 :::

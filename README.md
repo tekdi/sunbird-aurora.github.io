@@ -18,9 +18,10 @@ docs/
 ├── 6_configuration-catalogue.md     Every configurable setting
 ├── 7_non-functional-requirements.md
 ├── 8_integrations.md
-├── 9_roadmap.md
-├── 10_open-questions.md             Decisions still to be confirmed
-└── 11_glossary.md
+├── 9_infrastructure.mdx             Servers, total resources, prerequisites
+├── 10_roadmap.md
+├── 11_open-questions.md             Decisions still to be confirmed
+└── 12_glossary.md
 ```
 
 The sidebar is generated from this folder structure. The number at the start of each file name sets its order and does not appear in the URL.
@@ -29,7 +30,7 @@ The sidebar is generated from this folder structure. The number at the start of 
 
 - Describe Aurora's intended, generic behaviour. Use the generic terms (Learner, Instructor, Centre Head, Centre, Batch, Programme), not any one organisation's names.
 - This site is public. Do not add internal identifiers, credentials or security findings.
-- Mark undecided points with an `:::info To confirm` box that states the proposed default, and list them in `docs/10_open-questions.md`.
+- Mark undecided points with an `:::info To confirm` box that states the proposed default, and list them in `docs/11_open-questions.md`.
 - Use relative file links between pages (for example `./modules/9_attendance.md`). The build fails on broken links.
 
 ## Local development

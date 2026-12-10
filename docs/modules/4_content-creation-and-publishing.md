@@ -88,7 +88,7 @@ The workspace is where creators and reviewers manage their work.
 | Notifications on submit, publish and reject | On |
 
 :::info To confirm
-These items are on the [roadmap](../9_roadmap.md) for the Next phase, not v1:
+These items are on the [roadmap](../10_roadmap.md) for the Next phase, not v1:
 - bulk content upload and autosave;
 - one course in several languages;
 - sharing content between programmes;
