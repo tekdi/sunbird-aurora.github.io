@@ -59,7 +59,7 @@ How Aurora must behave, beyond what it does.
 - Aurora is open source and free of licence fees.
 - It can be installed by an organisation on its own infrastructure, using containers.
 - Database changes are delivered as versioned migrations, so any installation can be set up and upgraded reproducibly.
-- Every setting is documented, and APIs will be documented for integration (see [Roadmap](./10_roadmap.md)).
+- Every setting is documented, and APIs will be documented for integration after version 1.
 
 :::info To confirm
 The **open-source licence** for Aurora.

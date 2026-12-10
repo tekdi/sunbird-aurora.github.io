@@ -35,7 +35,7 @@ Aurora does not lock organisations into one dashboard tool. Instead, every chang
 3. The reporting service receives the event, transforms it and updates the reporting tables.
 4. Dashboards read the reporting tables.
 
-Reports are updated within moments of each change, and querying them never slows down the apps.
+Each service keeps its own data. The reporting database brings it together from the events, so reports can combine data from every service without querying the services themselves or slowing down the apps.
 
 ### 3. Custom fields in reports
 

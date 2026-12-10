@@ -54,18 +54,20 @@ Access can be restricted to a programme's members when needed.
 - Decide what each role can do and see. See [Roles and Permissions](../2_roles-and-permissions.md).
 - Define admin levels and create admin roles for each.
 
-### 5. Rules
+### 5. Configurable programme rules
 
-| Rule | Example |
-|---|---|
-| Attendance counting | Present in any session that day counts as present for the day |
-| Attendance correction window | Corrections allowed for 15 days |
-| Certificates | One template for the whole organisation, or one per course |
-| Pass mark | 40% by default, set per course |
-| Self-registration | Allowed for learners only, with OTP verification |
-| Academic years | Used or not used by this programme |
+Each programme sets its own rules. Admins change them in settings, without any code changes. Some of the rules a programme can configure:
 
-The full list is in the [Configuration Catalogue](../6_configuration-catalogue.md).
+| Rule | What can be configured | Default |
+|---|---|---|
+| Attendance counting | How session attendance adds up to daily attendance | Present in any session that day counts as present for the day |
+| Attendance correction window | How many days back attendance can be changed | 15 days |
+| Certificates | A default template for the programme, and optionally one per course | Programme default template |
+| Pass mark | The score needed to pass, per assessment or course | 40% |
+| Self-registration | Whether people can register themselves, with OTP verification and optional approval | Allowed for learners, with OTP, no approval |
+| Academic years | Whether the programme organises its work by academic year | Used |
+
+Every configurable setting, with its level and default, is listed in the [Configuration Catalogue](../6_configuration-catalogue.md).
 
 ### 6. Appearance and app behaviour
 
@@ -95,6 +97,8 @@ Per programme (and per domain), the organisation sets:
 - Everything a user does is recorded against the programme they are working in.
 
 :::info To confirm
-- **Location levels:** fully configurable per organisation (proposed default). Today's deployment uses fixed levels.
+- **Location levels:** fully configurable per organisation (proposed default). The current release uses fixed location levels.
 - **Programme switching:** whether learners can enrol themselves in additional programmes from the learner app.
+- **Programme type:** whether a programme is marked as a learner programme or a volunteer programme. Volunteer programmes typically need registration approval, registration on behalf of an organisation (the organisation registers first, then its members), and surveys.
+- **Required courses for staff:** using a programme for workplace learning, where staff are assigned required courses and their managers track completion.
 :::

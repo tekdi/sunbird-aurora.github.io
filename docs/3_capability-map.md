@@ -33,7 +33,7 @@ Aurora's apps sit on twelve capabilities, which share one foundation: Sunbird's 
 | | [Progress and certificates](./modules/10_progress-and-certificates.md) | Progress per learner and course, automatic certificates on completion, a template per course that falls back to the programme's default |
 | | [Notifications](./modules/11_notifications.md) and [Reporting](./modules/12_reporting.md) | SMS, push and email. All activity flows into one reporting database that any dashboard or BI tool can read |
 
-Items planned after version 1, such as bulk content upload, one course in several languages and sharing content between programmes, are listed in the [Roadmap](./10_roadmap.md).
+Items such as bulk content upload, one course in several languages and sharing content between programmes are planned after version 1.
 
 ## How the parts fit together
 

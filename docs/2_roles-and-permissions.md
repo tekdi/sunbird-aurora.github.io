@@ -123,5 +123,5 @@ See [Admin levels](#admin-levels) above and [Programmes and Configuration](./mod
 
 :::info To confirm
 - **Role model:** six fixed roles that organisations rename (proposed default), or fully custom roles created by each organisation.
-- **Grader role:** a separate role for evaluating assessments is on the [roadmap](./10_roadmap.md). Until then, instructors and centre heads enter and approve offline scores.
+- **Grader role:** a separate role for evaluating assessments is planned after version 1. Until then, instructors and centre heads enter and approve offline scores.
 :::
