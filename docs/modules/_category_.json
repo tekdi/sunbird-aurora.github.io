@@ -1,0 +1,8 @@
+{
+  "label": "Functional Modules",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Each Aurora v1 capability: what it does, who uses it, how it works and what an organisation can configure."
+  }
+}
