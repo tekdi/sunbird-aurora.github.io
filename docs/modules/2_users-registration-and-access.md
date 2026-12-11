@@ -45,7 +45,7 @@ After signing in, a person who belongs to more than one programme, or holds more
 
 When a programme requires approval, new registrations wait as **Pending**.
 
-- The admin or lead for the person's location area reviews each registration and approves or rejects it.
+- The admin or centre head for the person's location area reviews each registration and approves or rejects it.
 - They see counts of registered, approved and rejected people in their area.
 - Approved people become **Active**. Rejected people are told and cannot use the programme.
 
@@ -80,7 +80,7 @@ Status is held per programme, so a person can be active in one programme and arc
 4. If accounts already exist for that mobile number, Aurora lists them so the learner can sign in instead.
 5. The learner fills in the registration form (the programme's profile fields) and chooses a password.
 6. Aurora creates the account as a **Learner** in that programme. The role is always Learner for self-registration.
-7. If the programme requires approval, the status is **Pending** until an area admin or lead approves or rejects it. Otherwise it is **Active** and the learner is signed in.
+7. If the programme requires approval, the status is **Pending** until an area admin or centre head approves or rejects it. Otherwise it is **Active** and the learner is signed in.
 8. A welcome notification is sent.
 
 ## Business rules
@@ -103,8 +103,3 @@ Status is held per programme, so a person can be active in one programme and arc
 | Approval required after registration | No |
 | Single sign-on provider | None |
 | Guardian consent age | Not used |
-
-:::info To confirm
-- **OTP sign-up:** confirm it is available.
-- **Email OTP:** whether email can be used instead of mobile for OTP.
-:::

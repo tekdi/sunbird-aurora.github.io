@@ -53,10 +53,9 @@ Cancelling works the same way. Cancelled sessions stay in history but no longer 
 ## Workflow: scheduling a session for several centres
 
 1. The instructor or centre head opens **Schedule session** and chooses **Several batches**.
-2. They select batches from a picker grouped by centre, with search and select-all. Only batches assigned to them are listed. (Proposed: Aurora suggests batches that share the same subject, level and language.)
-3. (Proposed: Aurora checks for timetable clashes with each batch's existing sessions.)
-4. They set the session type, time, repetition, online link or location, and learning-plan topics.
-5. Aurora creates the session(s) and notifies the batches.
+2. They select batches from a picker grouped by centre, with search and select-all. Only batches assigned to them are listed.
+3. They set the session type, time, repetition, online link or location, and learning-plan topics.
+4. Aurora creates the session(s) and notifies the batches.
 
 ## Business rules
 
@@ -76,9 +75,3 @@ Cancelling works the same way. Cancelled sessions stay in history but no longer 
 | Online meeting provider for automatic attendance | Zoom |
 | How far ahead repeating sessions are created | End of the academic year |
 | Default session length | 2 hours |
-
-:::info To confirm
-- **Google Meet** automatic attendance: not included unless confirmed.
-- **Creating meeting links automatically** from Aurora, rather than pasting a link: not included unless confirmed.
-- **Batch suggestions and clash checks** when scheduling for several batches: proposed, not yet confirmed.
-:::

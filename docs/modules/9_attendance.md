@@ -33,7 +33,7 @@ Daily attendance is worked out from session attendance using the programme's rul
 ### 3. Automatic capture for online sessions
 
 1. After an online session ends, Aurora fetches the participant list from the meeting provider.
-2. It matches participants to learners (proposed: by email or name; see To confirm).
+2. It matches participants to learners.
 3. Matched learners are marked present. Learners in the session's batches who did not join are marked absent.
 4. The instructor can review and correct the result later, within the correction window.
 
@@ -84,8 +84,3 @@ Automatic capture works only for meetings created under the programme's connecte
 | Capture location and photo | Off |
 | Automatic online attendance | On, for meetings created under the programme's connected provider account |
 | Attendance bands | Low below 33%, high above 66% |
-
-:::info To confirm
-- **Minimum time in an online session** to count as present (for example 50% of its length): proposed as a programme setting, off by default.
-- **Matching participants to learners:** how online participants are matched to learners (email, name or a meeting registration link) needs confirming.
-:::

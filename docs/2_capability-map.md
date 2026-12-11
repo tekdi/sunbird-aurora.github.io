@@ -11,10 +11,10 @@ Aurora's apps share one foundation: Sunbird's content and assessment services, A
 
 | App | Used by | Purpose |
 |---|---|---|
-| **Learner portal** (web) | Learners | Sign up, learn from courses and content, take assessments, see the timetable and join online sessions, track progress, download certificates |
-| **Learner mobile app** | Learners | The learner portal on Android. Learning progress is saved on the device and synced when the connection returns |
-| **Instructor portal** | Instructors, Centre Heads | Manage learners in their centres and batches, schedule sessions, mark and correct attendance, follow the learning plan, enter offline assessment scores, follow learner progress |
-| **Admin portal** | Admins, Content Creators, Content Reviewers | Configure programmes, manage people, centres and batches, create, review and publish content and assessments, build learning plans, issue certificates |
+| **[Learner portal](./modules/6_learning-apps.md#learner-portal-and-mobile-app)** (web) | Learners | [Sign up](./modules/2_users-registration-and-access.md), learn from [courses and content](./modules/4_content-creation-and-publishing.md), take [assessments](./modules/5_question-bank-and-assessments.md), see the [timetable and join online sessions](./modules/7_sessions-and-scheduling.md), track [progress, download certificates](./modules/10_progress-and-certificates.md) |
+| **[Learner mobile app](./modules/6_learning-apps.md#learner-portal-and-mobile-app)** | Learners | The learner portal on Android. [Learning progress is saved on the device](./modules/6_learning-apps.md#working-with-poor-connectivity) and synced when the connection returns |
+| **[Instructor portal](./modules/6_learning-apps.md#instructor-portal)** | Instructors, Centre Heads | Manage learners in their [centres and batches](./modules/3_centres-batches-and-academic-years.md), [schedule sessions](./modules/7_sessions-and-scheduling.md), [mark and correct attendance](./modules/9_attendance.md), follow the [learning plan](./modules/8_learning-plan.md), enter [offline assessment scores](./modules/5_question-bank-and-assessments.md), follow [learner progress](./modules/10_progress-and-certificates.md) |
+| **[Admin portal](./modules/6_learning-apps.md#admin-portal)** | Admins, Content Creators, Content Reviewers | [Configure programmes](./modules/1_programmes-and-configuration.md), [manage people](./modules/2_users-registration-and-access.md), [centres and batches](./modules/3_centres-batches-and-academic-years.md), [create, review and publish content](./modules/4_content-creation-and-publishing.md) and [assessments](./modules/5_question-bank-and-assessments.md), build [learning plans](./modules/8_learning-plan.md), issue [certificates](./modules/10_progress-and-certificates.md) |
 
 ## How the parts fit together
 

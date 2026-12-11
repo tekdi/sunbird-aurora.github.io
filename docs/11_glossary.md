@@ -10,12 +10,12 @@ title: Glossary
 | **Academic year** | The period a programme's centres, batches and activity belong to. One is active at a time. |
 | **Admin level** | A layer of administration the programme defines (for example region or district). Admins at each level manage their own area. |
 | **Area** | The part of a programme a person is responsible for: their batches, centres, or the region their admin level covers. |
-| **Area Admin** | The role that manages one area of a programme, for example a district: creates centre heads, instructors and learners there, manages centres, and follows attendance, progress and results. |
+| **Area Admin** | The role that manages one area of a programme, for example a district: creates centre heads, instructors and learners there, manages centres and batches, schedules sessions, marks attendance, follows the learning plan, progress and results. |
 | **Assessment** | A quiz or test built from a question set. |
 | **Batch** | A group of learners within one centre who learn together. |
 | **Category / framework** | The programme's way of classifying content: subject, level, language, skill and so on. |
 | **Centre** | A place where learning happens, physical or remote. |
-| **Centre Head** | The role that manages one or more centres and their instructors. |
+| **Centre Head** | The role that manages one or more centres and their instructors. A centre head also reviews new registrations in their location area and approves or rejects them, from the instructor portal. |
 | **Certificate template** | The design used to produce a course's certificate. |
 | **Channel** | The content space a programme's content belongs to. |
 | **Content Creator / Reviewer** | The roles that build content and that review and publish it. |
@@ -27,7 +27,6 @@ title: Glossary
 | **Event** | A message published whenever something changes in Aurora, used to build reports. |
 | **Installation** | One running copy of Aurora: its servers, database and web addresses. One installation serves many programmes. See [Key Concepts](./3_key-concepts.mdx). |
 | **Instructor** | The role that runs day-to-day learning for batches. |
-| **Lead** | A person responsible for a location area who reviews new registrations there and approves or rejects them, from the instructor portal. |
 | **Learner** | The role that learns: signs up, learns, takes assessments and earns certificates. |
 | **Learning plan** | The topics a batch should cover for a subject or skill. |
 | **OTP** | One-time password, sent by SMS to verify a mobile number. |

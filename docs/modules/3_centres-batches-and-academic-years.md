@@ -81,8 +81,3 @@ Programmes can add their own statuses (for example *completed* or *placed*).
 | Learners may be in more than one batch | Yes |
 | Extra membership statuses | None |
 | Academic years used | Yes |
-
-:::info To confirm
-- **Automatic yearly cycles** (next year set up in advance, with an overlap period) are planned for the future. For now, academic years are created by an admin.
-- **Batch capacity:** whether batches have a maximum size and automatic assignment.
-:::

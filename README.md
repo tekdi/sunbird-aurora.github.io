@@ -20,7 +20,7 @@ docs/
 ├── 8_non-functional-requirements.md
 ├── 9_integrations.md
 ├── 9_infrastructure.mdx              Hidden from the sidebar (unlisted) until the technical docs are added
-├── 10_open-questions.md              Decisions still to be confirmed
+├── 10_faq.md                         Frequently asked questions
 ├── 11_glossary.md
 └── 12_contact-us.md
 ```
@@ -31,7 +31,7 @@ The sidebar is generated from this folder structure. The number at the start of 
 
 - Describe Aurora's intended, generic behaviour. Use the generic terms (Learner, Instructor, Centre Head, Centre, Batch, Programme), not any one programme's names.
 - This site is public. Do not add internal identifiers, credentials or security findings.
-- Mark undecided points with an `:::info To confirm` box that states the proposed default, and list them in `docs/10_open-questions.md`.
+- Describe only what is decided. Do not add undecided points or "to confirm" notes.
 - Use relative file links between pages (for example `./modules/9_attendance.md`). The build fails on broken links.
 
 ## Local development

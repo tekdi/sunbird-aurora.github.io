@@ -30,12 +30,6 @@ Aurora has a learner web portal and mobile app, an instructor portal and an admi
 - Learning progress is saved on the device first and synced when the connection returns, so no progress is lost.
 - Video and audio adapt to the connection where the format allows.
 
-:::info To confirm
-- **Mobile app:** the scope of the Android app, and whether content can be **downloaded for offline playback**, need confirming. The proposed scope is an Android app that wraps the learner portal, with offline progress sync. Full offline playback would follow later.
-- **iOS app:** an idea to discuss, not in any plan.
-- **Help and support:** a page where learners raise a query, follow its status and exchange replies with the support team. An idea to discuss, not in any plan.
-:::
-
 ## Instructor portal
 
 **Who uses it:** Instructors and Centre Heads.
@@ -50,7 +44,7 @@ Aurora has a learner web portal and mobile app, an instructor portal and an admi
 - **Learning plan:** follow and mark topics complete (see [Learning Plan](./8_learning-plan.md)).
 - **Assessments:** before-and-after tests, offline score entry and approval.
 - **Learner details:** each learner's attendance, progress and scores.
-- **Registration approvals:** for leads, a list of pending registrations in their area to approve or reject, with counts of registered, approved and rejected people (see [Users, Registration and Access](./2_users-registration-and-access.md#5-registration-approval)).
+- **Registration approvals:** for centre heads, a list of pending registrations in their area to approve or reject, with counts of registered, approved and rejected people (see [Users, Registration and Access](./2_users-registration-and-access.md#5-registration-approval)).
 - **Centre Head views:** instructors and centres they manage, with roll-ups across all their centres.
 
 ## Admin portal
