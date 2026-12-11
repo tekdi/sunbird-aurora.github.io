@@ -70,9 +70,3 @@ Creators build question banks, quizzes and tests. Learners take them online or o
 | Pass mark | 40% |
 | Show results to learner immediately | Yes |
 | Automatic evaluation of uploaded answer sheets | Off |
-
-:::info To confirm
-- **Automatic (AI) evaluation:** whether automatic evaluation of answer sheets is included as standard, or offered as an optional add-on.
-- **Grader role:** a separate grader role is planned for the future.
-- **Question types:** confirm the full list against the question-set editor, in particular match the following and arrange in sequence.
-:::

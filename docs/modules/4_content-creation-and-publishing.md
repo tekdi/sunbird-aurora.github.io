@@ -86,11 +86,3 @@ The workspace is where creators and reviewers manage their work.
 | Content channel per programme | Set when the programme is created |
 | Categories (framework) per programme | Set when the programme is created |
 | Notifications on submit, publish and reject | On |
-
-:::info To confirm
-These items are planned for the future:
-- bulk content upload and autosave;
-- one course in several languages;
-- sharing content between programmes;
-- reviewers editing directly, with tracked changes.
-:::

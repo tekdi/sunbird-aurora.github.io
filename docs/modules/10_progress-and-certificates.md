@@ -71,8 +71,3 @@ Completion is decided by the platform, not by the app.
 | Default pass mark | 40% |
 | Certificate validity | No expiry |
 | Who can re-issue certificates | Programme Admin and Area Admins |
-
-:::info To confirm
-- **Certificate verification page:** a public page where anyone can check a certificate by its ID is proposed.
-- **Certificate validity:** confirm whether certificates expire.
-:::

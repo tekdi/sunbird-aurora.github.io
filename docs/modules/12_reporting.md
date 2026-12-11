@@ -51,7 +51,3 @@ Each programme's custom profile fields are available in reports without code cha
 - The reporting database is read-only for dashboards.
 - Reports keep history: archived users, moved learners and cancelled sessions remain visible in historical figures.
 - Personal data in reports follows the programme's data-protection policy.
-
-:::info To confirm
-- **Built-in dashboards:** whether Aurora ships ready-made dashboards (for example a Superset starter pack), or only the reporting database.
-:::

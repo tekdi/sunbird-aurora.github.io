@@ -11,7 +11,7 @@ Aurora is built on Sunbird building blocks and works with common external servic
 |---|---|---|
 | **Keycloak** (or a compatible identity provider) | Sign-in, tokens, single sign-on | Yes |
 | **Sunbird Knowlg** | Storing, searching and serving content and courses; content categories (frameworks) | Yes |
-| **Sunbird Inquiry** | Questions and question sets | Yes |
+| **Sunbird inQuiry** | Questions and question sets | Yes |
 | **Sunbird editors and players** | Authoring content, courses and question sets; playing every content type | Yes |
 | **Sunbird RC** | Issuing and rendering verifiable certificates | Yes, for certificates |
 | **Kafka** | Carrying events from Aurora's services to reporting | Yes |

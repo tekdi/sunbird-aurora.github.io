@@ -24,7 +24,7 @@ export function Box({label, note, tags, depth = 0, row, children}: BoxProps) {
     React.isValidElement<BoxProps>(child) ? React.cloneElement(child, {depth: depth + 1}) : child,
   );
   return (
-    <div className={clsx(styles.box, styles[`depth${Math.min(depth, 5)}`])}>
+    <div className={clsx(styles.box, styles[`depth${Math.min(depth, 6)}`])}>
       <div className={styles.header}>
         <span className={styles.label}>{label}</span>
         {tags?.map((t) => (

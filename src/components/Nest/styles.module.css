@@ -61,6 +61,7 @@
 .depth3 { --nest-border: #c27a1f; --nest-bg: #fdf6ec; --nest-text: #8a5410; }
 .depth4 { --nest-border: #b8476b; --nest-bg: #fcf0f4; --nest-text: #87304d; }
 .depth5 { --nest-border: #5b6b7a; --nest-bg: #f4f6f8; --nest-text: #3c4853; }
+.depth6 { --nest-border: #1f8a8a; --nest-bg: #eef8f8; --nest-text: #156464; }
 
 /* Dark mode */
 [data-theme='dark'] .depth0 { --nest-border: #3cad6e; --nest-bg: #16271e; --nest-text: #8fdcae; }
@@ -69,3 +70,4 @@
 [data-theme='dark'] .depth3 { --nest-border: #dc9a45; --nest-bg: #2c2114; --nest-text: #f2c98f; }
 [data-theme='dark'] .depth4 { --nest-border: #d76d91; --nest-bg: #2e1820; --nest-text: #f1b1c6; }
 [data-theme='dark'] .depth5 { --nest-border: #8796a5; --nest-bg: #1e2328; --nest-text: #c7d0d9; }
+[data-theme='dark'] .depth6 { --nest-border: #3fb3b3; --nest-bg: #142a2a; --nest-text: #9fe0e0; }

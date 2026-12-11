@@ -32,10 +32,6 @@ How Aurora must behave, beyond what it does.
 - Reporting runs on its own database, so dashboards never slow down the apps.
 - Services can be scaled out independently.
 
-:::info To confirm
-**Tested volumes** for large programmes (learners, concurrent users, sessions and attendance records per day) need to be measured and published.
-:::
-
 ## Availability and reliability
 
 - Learning progress recorded offline is never lost. It is queued on the device and synced later.
@@ -60,7 +56,3 @@ How Aurora must behave, beyond what it does.
 - It can be installed by a programme on its own infrastructure, using containers.
 - Database changes are delivered as versioned migrations, so any installation can be set up and upgraded reproducibly.
 - Every setting is documented, and APIs will be documented for integration in the future.
-
-:::info To confirm
-The **open-source licence** for Aurora.
-:::
