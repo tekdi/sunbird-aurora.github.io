@@ -34,7 +34,7 @@ Aurora uses Sunbird's content services and editors for authoring, storing and se
 
 ### 3. Categories
 
-- Content is tagged with the organisation's categories, such as subject, level, language or skill.
+- Content is tagged with the programme's categories, such as subject, level, language or skill.
 - Admins define these categories (the framework) and their values, and link them to programmes.
 - Learners use the categories to filter and find content.
 
@@ -88,7 +88,7 @@ The workspace is where creators and reviewers manage their work.
 | Notifications on submit, publish and reject | On |
 
 :::info To confirm
-These items are planned after version 1, not in v1:
+These items are planned for the future:
 - bulk content upload and autosave;
 - one course in several languages;
 - sharing content between programmes;

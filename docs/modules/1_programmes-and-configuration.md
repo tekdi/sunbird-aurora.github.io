@@ -5,11 +5,11 @@ title: Programmes and Configuration
 
 # Programmes and Configuration
 
-One Aurora installation serves many programmes. Each organisation shapes Aurora through settings rather than code.
+One Aurora installation serves many programmes. Each programme shapes Aurora through settings rather than code.
 
 ## Overview
 
-A **programme** is a separate space on the installation: a project, a business unit or a partner organisation. Programmes can be nested: an organisation can sit at the top, with its programmes underneath.
+A **programme** is a separate space on the installation: a project, a business unit or a partner. Programmes can be nested: a programme can have sub-programmes underneath.
 
 Each programme has its own:
 
@@ -21,7 +21,7 @@ Each programme has its own:
 
 Access can be restricted to a programme's members when needed.
 
-**Who uses it:** the Organisation Admin.
+**Who uses it:** the Programme Admin.
 
 ## Features
 
@@ -44,14 +44,14 @@ Access can be restricted to a programme's members when needed.
 
 ### 3. Location hierarchy
 
-- The organisation defines its own location levels and names them (for example region → district → town, or state → district → block → village).
+- The programme defines its own location levels and names them (for example region → district → town, or state → district → block → village).
 - Each level is a list of places, each linked to its parent place.
 - Users and centres are tagged with their location. Admin area limits and reports use these tags.
 
 ### 4. Roles and permissions
 
-- Rename the generic roles to match the organisation's terms.
-- Decide what each role can do and see. See [Roles and Permissions](../2_roles-and-permissions.md).
+- Rename the generic roles to match the programme's terms.
+- Decide what each role can do and see. See [Roles and Permissions](../4_roles-and-permissions.md).
 - Define admin levels and create admin roles for each.
 
 ### 5. Configurable programme rules
@@ -67,11 +67,11 @@ Each programme sets its own rules. Admins change them in settings, without any c
 | Self-registration | Whether people can register themselves, with OTP verification and optional approval | Allowed for learners, with OTP, no approval |
 | Academic years | Whether the programme organises its work by academic year | Used |
 
-Every configurable setting, with its level and default, is listed in the [Configuration Catalogue](../6_configuration-catalogue.md).
+Every configurable setting, with its level and default, is listed in the [Configuration Catalogue](../7_configuration-catalogue.md).
 
 ### 6. Appearance and app behaviour
 
-Per programme (and per domain), the organisation sets:
+Per programme (and per domain), the Programme Admin sets:
 
 - logo, images, colours, about text and contact details;
 - whether sign-up and sign-in are shown, and the landing page;
@@ -81,7 +81,7 @@ Per programme (and per domain), the organisation sets:
 
 ## Workflow: setting up a new programme
 
-1. The Organisation Admin creates the programme and sets its details and domain.
+1. The Programme Admin creates the programme and sets its details and domain.
 2. They link the content channel and categories.
 3. They add the programme's profile fields and arrange them into forms.
 4. They review role names and permissions, and set the rules.
@@ -97,8 +97,8 @@ Per programme (and per domain), the organisation sets:
 - Everything a user does is recorded against the programme they are working in.
 
 :::info To confirm
-- **Location levels:** fully configurable per organisation (proposed default). The current release uses fixed location levels.
+- **Location levels:** fully configurable per programme (proposed default). At present, location levels are fixed.
 - **Programme switching:** whether learners can enrol themselves in additional programmes from the learner app.
-- **Programme type:** whether a programme is marked as a learner programme or a volunteer programme. Volunteer programmes typically need registration approval, registration on behalf of an organisation (the organisation registers first, then its members), and surveys.
+- **Programme type:** whether a programme is marked as a learner programme or a volunteer programme. Volunteer programmes typically need registration approval, registration on behalf of an institution (the institution registers first, then its members), and surveys.
 - **Required courses for staff:** using a programme for workplace learning, where staff are assigned required courses and their managers track completion.
 :::

@@ -1,5 +1,5 @@
 ---
-sidebar_position: 8
+sidebar_position: 9
 title: Integrations
 ---
 
@@ -27,4 +27,4 @@ Aurora is built on Sunbird building blocks and works with common external servic
 
 ## Adding more integrations
 
-Integration with other platforms and services, together with documented APIs and integration guides, is planned after version 1.
+Integration with other platforms and services, together with documented APIs and integration guides, is planned for the future.

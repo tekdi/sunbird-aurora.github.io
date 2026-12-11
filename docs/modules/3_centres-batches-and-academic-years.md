@@ -68,7 +68,7 @@ Programmes can add their own statuses (for example *completed* or *placed*).
 
 - A batch always belongs to exactly one centre.
 - A learner can be in more than one batch if the programme allows it (for example one batch per subject).
-- People see centres and batches only within their own area (see [Roles and Permissions](../2_roles-and-permissions.md)).
+- People see centres and batches only within their own area (see [Roles and Permissions](../4_roles-and-permissions.md)).
 - Creating centres and batches needs an active academic year when the programme uses academic years.
 - A learner cannot be marked as dropped out on a day their attendance has already been marked.
 
@@ -83,6 +83,6 @@ Programmes can add their own statuses (for example *completed* or *placed*).
 | Academic years used | Yes |
 
 :::info To confirm
-- **Automatic yearly cycles** (next year set up in advance, with an overlap period) are planned after version 1. In v1, academic years are created by an admin.
+- **Automatic yearly cycles** (next year set up in advance, with an overlap period) are planned for the future. For now, academic years are created by an admin.
 - **Batch capacity:** whether batches have a maximum size and automatic assignment.
 :::

@@ -78,7 +78,7 @@ Cancelling works the same way. Cancelled sessions stay in history but no longer 
 | Default session length | 2 hours |
 
 :::info To confirm
-- **Google Meet** automatic attendance: not in v1 unless confirmed.
-- **Creating meeting links automatically** from Aurora, rather than pasting a link: not in v1 unless confirmed.
-- **Batch suggestions and clash checks** when scheduling for several batches: proposed, not yet confirmed for v1.
+- **Google Meet** automatic attendance: not included unless confirmed.
+- **Creating meeting links automatically** from Aurora, rather than pasting a link: not included unless confirmed.
+- **Batch suggestions and clash checks** when scheduling for several batches: proposed, not yet confirmed.
 :::

@@ -9,9 +9,9 @@ These journeys show how Aurora's capabilities work together. Each step links to 
 
 ## 1. Launching a new programme
 
-**Actors:** Organisation Admin, Area Admins, Centre Heads
+**Actors:** Programme Admin, Area Admins, Centre Heads
 
-1. The Organisation Admin creates the programme, sets its web address and branding, and links its content categories. ([Programmes and Configuration](./modules/1_programmes-and-configuration.md))
+1. The Programme Admin creates the programme, sets its web address and branding, and links its content categories. ([Programmes and Configuration](./modules/1_programmes-and-configuration.md))
 2. They add the programme's profile fields and forms, and review role names, permissions and rules.
 3. They create the active academic year. ([Centres, Batches and Academic Years](./modules/3_centres-batches-and-academic-years.md))
 4. They set up the location list, or import it.

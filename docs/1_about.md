@@ -10,7 +10,7 @@ Sunbird Aurora is a free, open-source platform for running learning programmes o
 
 ## What Aurora is
 
-Aurora is part of the [Sunbird](https://sunbird.org) family of Digital Public Goods. Pratham and Tekdi Technologies co-created it while building Pratham's learning platform, then made it general so that any organisation can use it. Every capability is already in daily use across Pratham's programmes in several Indian states.
+Aurora is part of the [Sunbird](https://sunbird.org) family of Digital Public Goods. Pratham and Tekdi Technologies co-created it while building Pratham's learning platform, then made it general so that any programme can use it. Every capability is already in daily use across Pratham's programmes in several Indian states.
 
 ## Design principles
 
@@ -20,7 +20,7 @@ Aurora is part of the [Sunbird](https://sunbird.org) family of Digital Public Go
 | **Configuration before customisation** | Programme, Roles, admin levels, profile fields and rules are configurable through API's. |
 | **Structured, blended learning** | Instructors, centres, batches, online and in-person sessions and attendance sit alongside self-paced courses. |
 | **Works where connectivity is poor** | Learners can use a mobile app, and learning progress is queued and synced when the connection returns. |
-| **Open and free** | There is no licence fee. Organisations install, adapt and extend Aurora themselves, and contribute back. |
+| **Open and free** | There is no licence fee. Programmes install, adapt and extend Aurora themselves, and contribute back. |
 
 ## Who it is for
 
@@ -28,34 +28,35 @@ Aurora is part of the [Sunbird](https://sunbird.org) family of Digital Public Go
 - NGO programmes
 - Skilling and training providers
 - Government programmes
-- Large organisations that train people at scale
+- Large programmes that train people at scale
 
-Each organisation names roles, centres and groups in its own words. The building blocks stay the same.
+Each programme names roles, centres and groups in its own words. The building blocks stay the same.
 
-| Type of organisation | Learner | Instructor | Centre Head | Centre | Batch |
+| Type of programme | Learner | Instructor | Centre Head | Centre | Batch |
 |---|---|---|---|---|---|
 | School system | Student | Teacher | Principal | School | Class |
 | College or university | Student | Lecturer | Head of department | Department | Section |
 | NGO programme | Participant | Facilitator | Centre coordinator | Learning centre | Batch |
 | Skilling provider | Trainee | Trainer | Centre head | Training centre | Cohort |
-| Large organisation | Employee | Trainer or manager | Branch head | Branch or office | Team |
+| Corporate training | Employee | Trainer or manager | Branch head | Branch or office | Team |
 
 
 ## How to read this documentation
 
 | Section | Read it to learn |
 |---|---|
-| [Roles and Permissions](./2_roles-and-permissions.md) | Who uses Aurora and what each role can do |
-| [Capability Map](./3_capability-map.md) | The twelve v1 capabilities at a glance |
-| [Functional Modules](./modules/1_programmes-and-configuration.md) | Each capability in detail: features, workflows, rules and settings |
+| [Capability Map](./2_capability-map.md) | Aurora's apps and how the parts fit together |
+| [Key Concepts](./3_key-concepts.mdx) | Installation, programmes, domains, locations, areas and memberships, and how they nest |
+| [Roles and Permissions](./4_roles-and-permissions.md) | Who uses Aurora and what each role can do |
 | [End-to-End Workflows](./5_workflows.md) | How the capabilities work together in real journeys |
-| [Configuration Catalogue](./6_configuration-catalogue.md) | Every setting an organisation can change |
-| [Non-Functional Requirements](./7_non-functional-requirements.md) | Security, multi-tenancy, scale, offline use and languages |
-| [Integrations](./8_integrations.md) | External systems Aurora works with |
-| [Infrastructure](./9_infrastructure.mdx) | Servers and services needed to run Aurora |
-| [Open Questions](./11_open-questions.md) | Points still to be confirmed |
-| [Glossary](./12_glossary.md) | Terms used across the documentation |
+| [Functional Modules](./modules/1_programmes-and-configuration.md) | Each capability in detail: features, workflows, rules and settings |
+| [Configuration Catalogue](./7_configuration-catalogue.md) | Every setting a programme can change |
+| [Non-Functional Requirements](./8_non-functional-requirements.md) | Security, multi-tenancy, scale, offline use and languages |
+| [Integrations](./9_integrations.md) | External systems Aurora works with |
+| [Open Questions](./10_open-questions.md) | Points still to be confirmed |
+| [Glossary](./11_glossary.md) | Terms used across the documentation |
+| [Contact Us](./12_contact-us.md) | Who builds Aurora and how to reach us |
 
 :::info To confirm
-Boxes like this one mark product decisions that are still open. Each one states the proposed default. The full list is in [Open Questions](./11_open-questions.md).
+Boxes like this one mark product decisions that are still open. Each one states the proposed default. The full list is in [Open Questions](./10_open-questions.md).
 :::

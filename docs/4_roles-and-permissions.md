@@ -1,11 +1,11 @@
 ---
-sidebar_position: 2
+sidebar_position: 4
 title: Roles and Permissions
 ---
 
 # Roles and Permissions
 
-Aurora has six generic roles. Every Programme can rename them, and decides what each role can do and see.
+Aurora has seven generic roles. Every Programme can rename them, and decides what each role can do and see.
 
 ## The roles at a glance
 
@@ -16,9 +16,8 @@ Aurora has six generic roles. Every Programme can rename them, and decides what 
 | **Centre Head** | Manages one or more centres and the instructors who work in them, and can do everything an instructor can. | Instructor portal |
 | **Content Creator** | Builds courses, content, question banks and assessments. | Admin portal |
 | **Content Reviewer** | Checks content and publishes it to learners. Nothing reaches learners until a reviewer publishes it. | Admin portal |
+| **Area Admin** | Manages one area of a programme, for example a district: creates centre heads, instructors and learners there, manages centres and batches, follows attendance, progress and results, and issues certificates. | Admin portal |
 | **Programme Admin** | Sets up programmes, structure, roles, rules and users. Admins exist at the levels each Programme defines. | Admin portal |
-
-Admins and centre heads set up the structure that instructors work in. Creators and reviewers supply the content. Both meet in what the learner sees.
 
 ## How roles work
 
@@ -30,7 +29,7 @@ Admins and centre heads set up the structure that instructors work in. Creators 
 
 The table below is the default when a programme is created. The Programme Admin can change it per programme.
 
-| Action | Learner | Instructor | Centre Head | Content Creator | Content Reviewer | Area Admin | Org Admin |
+| Action | Learner | Instructor | Centre Head | Content Creator | Content Reviewer | Area Admin | Programme Admin |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **Programmes and configuration** |
 | Create and configure programmes | | | | | | | ✓ |
@@ -52,9 +51,9 @@ The table below is the default when a programme is created. The Programme Admin 
 | Schedule, edit and cancel sessions | | ✓ own batches | ✓ own centres | | | | |
 | Mark and correct attendance | | ✓ own batches | ✓ own centres | | | | |
 | **Learning plan and assessments** |
-| Mark learning-plan topics complete | | ✓ | ✓ | | | | |
+| Mark learning-plan topics complete | | ✓ own batches | ✓ own centres | | | | |
 | Take assessments | ✓ | | | | | | |
-| Enter or approve offline scores | | ✓ | ✓ | | | | |
+| Enter or approve offline scores | | ✓ own batches | ✓ own centres | | | | |
 | **Results** |
 | View own progress and certificates | ✓ | | | | | | |
 | View progress and attendance of others | | ✓ own batches | ✓ own centres | | | ✓ own area | ✓ |
