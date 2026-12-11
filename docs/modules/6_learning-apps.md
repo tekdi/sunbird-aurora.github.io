@@ -16,14 +16,14 @@ Aurora has a learner web portal and mobile app, an instructor portal and an admi
 - **Programme home page:** shows the programmes offered at that web address, with each programme's own branding, about text and contact details.
 - **Registration and sign-in:** see [Users, Registration and Access](./2_users-registration-and-access.md).
 - **My learning:** courses assigned to the learner and their batch, in-progress courses first.
-- **Explore:** browse and search published content with the organisation's category filters.
+- **Explore:** browse and search published content with the programme's category filters.
 - **Course page:** the course outline, progress per unit and lesson, and a continue button that resumes where the learner left off.
 - **Player:** plays every supported content type and assessments in one consistent player.
 - **Timetable:** upcoming online and in-person sessions for the learner's batches, with a join link for online sessions. Each session shows its learning-plan topics and the resources to open before and after it.
 - **Progress and certificates:** progress per course, certificates to view and download.
 - **Notifications:** an in-app list, with unread count.
 - **Profile:** profile details, change password, language choice.
-- **Languages:** the interface is available in the languages the organisation enables, including right-to-left scripts.
+- **Languages:** the interface is available in the languages the programme enables, including right-to-left scripts.
 
 ### Working with poor connectivity
 
@@ -31,7 +31,7 @@ Aurora has a learner web portal and mobile app, an instructor portal and an admi
 - Video and audio adapt to the connection where the format allows.
 
 :::info To confirm
-- **Mobile app:** the version 1 Android app, and whether content can be **downloaded for offline playback** in v1, need confirming. The proposed v1 scope is an Android app that wraps the learner portal, with offline progress sync. Full offline playback would follow.
+- **Mobile app:** the scope of the Android app, and whether content can be **downloaded for offline playback**, need confirming. The proposed scope is an Android app that wraps the learner portal, with offline progress sync. Full offline playback would follow later.
 - **iOS app:** an idea to discuss, not in any plan.
 - **Help and support:** a page where learners raise a query, follow its status and exchange replies with the support team. An idea to discuss, not in any plan.
 :::

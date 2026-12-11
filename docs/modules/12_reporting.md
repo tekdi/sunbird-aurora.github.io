@@ -9,7 +9,7 @@ All activity in Aurora flows into one reporting database that any dashboard tool
 
 ## Overview
 
-Aurora does not lock organisations into one dashboard tool. Instead, every change in the platform is published as an event, and a reporting service turns those events into easy-to-query tables. Organisations connect the BI tool they prefer, such as Superset, Metabase or Power BI.
+Aurora does not lock programmes into one dashboard tool. Instead, every change in the platform is published as an event, and a reporting service turns those events into easy-to-query tables. Programmes connect the BI tool they prefer, such as Superset, Metabase or Power BI.
 
 **Who uses it:** Admins and data teams.
 
@@ -50,8 +50,8 @@ Each programme's custom profile fields are available in reports without code cha
 
 - The reporting database is read-only for dashboards.
 - Reports keep history: archived users, moved learners and cancelled sessions remain visible in historical figures.
-- Personal data in reports follows the organisation's data-protection policy.
+- Personal data in reports follows the programme's data-protection policy.
 
 :::info To confirm
-- **Built-in dashboards:** whether v1 ships ready-made dashboards (for example a Superset starter pack), or only the reporting database.
+- **Built-in dashboards:** whether Aurora ships ready-made dashboards (for example a Superset starter pack), or only the reporting database.
 :::

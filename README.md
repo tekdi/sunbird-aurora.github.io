@@ -10,27 +10,28 @@ The site is built with [Docusaurus](https://docusaurus.io/).
 
 ```text
 docs/
-├── 1_about.md                       Home page: what Aurora is and who it is for
-├── 2_roles-and-permissions.md       Roles, admin levels, permission matrix
-├── 3_capability-map.md              Apps and the twelve v1 capabilities
-├── modules/                         One page per capability
-├── 5_workflows.md                   End-to-end journeys
-├── 6_configuration-catalogue.md     Every configurable setting
-├── 7_non-functional-requirements.md
-├── 8_integrations.md
-├── 9_infrastructure.mdx             Servers, total resources, prerequisites
-├── 10_roadmap.md
-├── 11_open-questions.md             Decisions still to be confirmed
-└── 12_glossary.md
+├── 1_about.md                        Home page: what Aurora is and who it is for
+├── 2_capability-map.md               Apps and capabilities
+├── 3_key-concepts.mdx                Installation, programmes, domains, locations, areas, memberships
+├── 4_roles-and-permissions.md        Roles and the permission matrix
+├── 5_workflows.md                    End-to-end journeys (read before the modules)
+├── modules/                          One page per capability (sidebar position 6)
+├── 7_configuration-catalogue.md      Every configurable setting
+├── 8_non-functional-requirements.md
+├── 9_integrations.md
+├── 9_infrastructure.mdx              Hidden from the sidebar (unlisted) until the technical docs are added
+├── 10_open-questions.md              Decisions still to be confirmed
+├── 11_glossary.md
+└── 12_contact-us.md
 ```
 
 The sidebar is generated from this folder structure. The number at the start of each file name sets its order and does not appear in the URL.
 
 ## Writing guidelines
 
-- Describe Aurora's intended, generic behaviour. Use the generic terms (Learner, Instructor, Centre Head, Centre, Batch, Programme), not any one organisation's names.
+- Describe Aurora's intended, generic behaviour. Use the generic terms (Learner, Instructor, Centre Head, Centre, Batch, Programme), not any one programme's names.
 - This site is public. Do not add internal identifiers, credentials or security findings.
-- Mark undecided points with an `:::info To confirm` box that states the proposed default, and list them in `docs/11_open-questions.md`.
+- Mark undecided points with an `:::info To confirm` box that states the proposed default, and list them in `docs/10_open-questions.md`.
 - Use relative file links between pages (for example `./modules/9_attendance.md`). The build fails on broken links.
 
 ## Local development

@@ -38,7 +38,7 @@ Completion is decided by the platform, not by the app.
 
 - When a course is complete and has a certificate, **Aurora issues the certificate automatically.**
 - **Template:** each course can have its own certificate template. If it has none, the programme's default template is used.
-- **Contents:** learner name, course name, issue date, a unique certificate ID and the issuing organisation.
+- **Contents:** learner name, course name, issue date, a unique certificate ID and the issuing programme.
 - **Format:** certificates are verifiable digital credentials, and can be viewed online or downloaded as PDF. They support non-Latin scripts, including Indic and right-to-left scripts.
 - **Re-issue:** an admin can re-issue a certificate (for example after a name correction).
 
@@ -70,9 +70,9 @@ Completion is decided by the platform, not by the app.
 | Template per course | Optional |
 | Default pass mark | 40% |
 | Certificate validity | No expiry |
-| Who can re-issue certificates | Org Admin and Area Admins |
+| Who can re-issue certificates | Programme Admin and Area Admins |
 
 :::info To confirm
-- **Certificate verification page:** a public page where anyone can check a certificate by its ID is proposed for v1.
+- **Certificate verification page:** a public page where anyone can check a certificate by its ID is proposed.
 - **Certificate validity:** confirm whether certificates expire.
 :::

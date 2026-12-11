@@ -1,0 +1,53 @@
+---
+sidebar_position: 3
+title: Key Concepts
+---
+
+import {Nest, Box} from '@site/src/components/Nest';
+
+# Key Concepts
+
+A few terms are used on every page of this documentation. This page defines them and shows how they fit inside each other.
+
+## How they nest
+
+<Nest>
+  <Box label="Installation" note="One running copy of Aurora. It serves many programmes.">
+    <Box label="Programme" tags={['Offered on one or more domains']} note="A separate space with its own users, roles, content, rules and branding.">
+      <Box label="Sub-programme" note="Optional. A programme nested under another programme." />
+      <Box label="Location hierarchy" tags={['Admin levels sit on these levels']} note="For example: State → District → Block → Village.">
+        <Box label="Centre" note="A place where learning happens, tagged with its location.">
+          <Box label="Batch" note="A group of learners in one centre who learn together.">
+            <Box label="Learners and instructors" tags={['Batch membership']} note="Each person's place in a batch, with its own status." />
+          </Box>
+        </Box>
+      </Box>
+      <Box label="People" tags={['Programme membership', 'Area']} note="Each person holds a role in the programme and works only within their area." />
+    </Box>
+  </Box>
+</Nest>
+
+---
+
+## Definitions
+
+| Term | What it means |
+|---|---|
+| **Installation** | One running copy of Aurora: its servers, database and web addresses. One installation serves many programmes, and every programme on it shares the same platform. |
+| **Programme** | A separate space on the installation, with its own users, roles, content, rules and branding. A person can belong to several programmes and hold a different role in each. |
+| **Sub-programme** | A programme nested under another programme, for example a regional or partner programme under a national one. |
+| **Domain** | A web address from which programmes are offered. A visitor to a domain sees only the programmes offered there, each with its own branding. |
+| **Location hierarchy** | The levels of places a programme uses, which the programme names itself, for example *state → district → block → village*. Users and centres are tagged with their location. |
+| **Admin level** | A layer of administration tied to a level in the location hierarchy, for example district admins. Each admin manages only the places at their level and below. |
+| **Area** | The part of a programme a person is responsible for. For an instructor, their batches. For a centre head, their centres. For an admin, the locations their admin level covers. People see and act only within their area. |
+| **Membership** | How a person belongs. A **programme membership** gives them a role in a programme. A **batch membership** places a learner or instructor in a batch, with a status: *active*, *inactive*, *dropped out*, *reassigned* or *archived*. |
+
+---
+
+## Where to read more
+
+| Concept | Described in |
+|---|---|
+| Programmes, sub-programmes, domains and location hierarchy | [Programmes and Configuration](./modules/1_programmes-and-configuration.md) |
+| Roles, admin levels and areas | [Roles and Permissions](./4_roles-and-permissions.md) |
+| Centres, batches and memberships | [Centres, Batches and Academic Years](./modules/3_centres-batches-and-academic-years.md) |

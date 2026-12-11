@@ -18,7 +18,7 @@ Creators build question banks, quizzes and tests. Learners take them online or o
 - Create questions with several question types: multiple choice (single and multiple answer), match the following, arrange in sequence, short answer and subjective (long answer).
 - Organise questions into question sets with sections.
 - Set marks per question.
-- Tag questions and sets with the organisation's categories.
+- Tag questions and sets with the programme's categories.
 - Question sets go through the same [review and publishing](./4_content-creation-and-publishing.md#review-and-publishing) workflow as other content.
 
 ### 2. Assessment types
@@ -72,7 +72,7 @@ Creators build question banks, quizzes and tests. Learners take them online or o
 | Automatic evaluation of uploaded answer sheets | Off |
 
 :::info To confirm
-- **Automatic (AI) evaluation in v1:** whether automatic evaluation of answer sheets is part of v1, or offered as an optional add-on.
-- **Grader role:** a separate grader role is planned after version 1.
-- **Question types:** confirm the full v1 list against the question-set editor, in particular match the following and arrange in sequence.
+- **Automatic (AI) evaluation:** whether automatic evaluation of answer sheets is included as standard, or offered as an optional add-on.
+- **Grader role:** a separate grader role is planned for the future.
+- **Question types:** confirm the full list against the question-set editor, in particular match the following and arrange in sequence.
 :::

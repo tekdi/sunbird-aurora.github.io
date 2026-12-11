@@ -5,7 +5,7 @@ title: Notifications
 
 # Notifications
 
-Aurora sends messages by SMS, email, push notification and in-app notification, using templates the organisation controls.
+Aurora sends messages by SMS, email, push notification and in-app notification, using templates the programme controls.
 
 ## Overview
 
@@ -60,9 +60,9 @@ Aurora sends messages by SMS, email, push notification and in-app notification, 
 | SMS provider | Chosen per installation |
 | Email server and sender address | Set per installation |
 | Push notifications | On, for the mobile app |
-| Templates per programme | Inherit the organisation's templates, can be overridden |
+| Templates per programme | Inherit the installation's default templates, can be overridden |
 
 :::info To confirm
-- **Templates per programme:** whether each programme can override the organisation's templates (proposed default).
-- **WhatsApp** as a channel is planned after version 1.
+- **Templates per programme:** whether each programme can override the installation's default templates (proposed default).
+- **WhatsApp** as a channel is planned for the future.
 :::

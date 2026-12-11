@@ -5,7 +5,7 @@ title: Attendance
 
 # Attendance
 
-Attendance is recorded per session, captured automatically for online sessions, and rolled up into daily attendance for each batch. Corrections are allowed within a window the organisation sets.
+Attendance is recorded per session, captured automatically for online sessions, and rolled up into daily attendance for each batch. Corrections are allowed within a window the programme sets.
 
 ## Overview
 
@@ -37,7 +37,7 @@ Daily attendance is worked out from session attendance using the programme's rul
 3. Matched learners are marked present. Learners in the session's batches who did not join are marked absent.
 4. The instructor can review and correct the result later, within the correction window.
 
-Automatic capture works only for meetings created under the organisation's connected account with a supported provider. A link from any other account, even with the same provider, is not captured, and attendance for that session must be marked by hand.
+Automatic capture works only for meetings created under the programme's connected account with a supported provider. A link from any other account, even with the same provider, is not captured, and attendance for that session must be marked by hand.
 
 ### 4. Corrections
 
@@ -68,7 +68,7 @@ Automatic capture works only for meetings created under the organisation's conne
 - Changes outside the correction window are refused by the platform, not just hidden in the app.
 - Attendance is only marked for learners who are members of the session's batches.
 - At least the programme's minimum number of sessions must be marked each day (one by default). Marking more is optional.
-- Instructors' own attendance is not recorded unless the programme turns it on. Organisations that already track staff attendance in an HR system usually leave it off.
+- Instructors' own attendance is not recorded unless the programme turns it on. Programmes that already track staff attendance in an HR system usually leave it off.
 - Every change records who made it and when.
 
 ## Configuration
@@ -82,7 +82,7 @@ Automatic capture works only for meetings created under the organisation's conne
 | Record instructors' own attendance | Off |
 | Allowed values for instructors' own attendance (when on) | Present, On leave, Half day |
 | Capture location and photo | Off |
-| Automatic online attendance | On, for meetings created under the organisation's connected provider account |
+| Automatic online attendance | On, for meetings created under the programme's connected provider account |
 | Attendance bands | Low below 33%, high above 66% |
 
 :::info To confirm

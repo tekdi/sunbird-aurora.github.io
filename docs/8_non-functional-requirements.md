@@ -1,5 +1,5 @@
 ---
-sidebar_position: 7
+sidebar_position: 8
 title: Non-Functional Requirements
 ---
 
@@ -33,7 +33,7 @@ How Aurora must behave, beyond what it does.
 - Services can be scaled out independently.
 
 :::info To confirm
-**Tested volumes** for large organisations (learners, concurrent users, sessions and attendance records per day) need to be measured and published before v1.
+**Tested volumes** for large programmes (learners, concurrent users, sessions and attendance records per day) need to be measured and published.
 :::
 
 ## Availability and reliability
@@ -45,7 +45,7 @@ How Aurora must behave, beyond what it does.
 ## Offline and low connectivity
 
 - The learner apps keep working on slow connections, and sync progress when the connection returns.
-- See [Learning Apps](./modules/6_learning-apps.md#working-with-poor-connectivity) for the v1 offline scope.
+- See [Learning Apps](./modules/6_learning-apps.md#working-with-poor-connectivity) for the offline scope.
 
 ## Languages and accessibility
 
@@ -57,9 +57,9 @@ How Aurora must behave, beyond what it does.
 ## Openness and deployment
 
 - Aurora is open source and free of licence fees.
-- It can be installed by an organisation on its own infrastructure, using containers.
+- It can be installed by a programme on its own infrastructure, using containers.
 - Database changes are delivered as versioned migrations, so any installation can be set up and upgraded reproducibly.
-- Every setting is documented, and APIs will be documented for integration after version 1.
+- Every setting is documented, and APIs will be documented for integration in the future.
 
 :::info To confirm
 The **open-source licence** for Aurora.
