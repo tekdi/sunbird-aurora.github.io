@@ -8,18 +8,16 @@ title: About Sunbird Aurora
 
 Sunbird Aurora is a free, open-source platform for running learning programmes of any size. It brings content, assessments, centres and batches, sessions, attendance, progress and certificates together in one place. One installation can serve many programmes.
 
-**Version 1 is planned for January 2027.**
-
 ## What Aurora is
 
-Aurora is part of the [Sunbird](https://sunbird.org) family of Digital Public Goods. Pratham and Tekdi Technologies co-created it while building Pratham's learning platform, then made it general so that any organisation can use it. Every capability in version 1 is already in daily use across Pratham's programmes in several Indian states.
+Aurora is part of the [Sunbird](https://sunbird.org) family of Digital Public Goods. Pratham and Tekdi Technologies co-created it while building Pratham's learning platform, then made it general so that any organisation can use it. Every capability is already in daily use across Pratham's programmes in several Indian states.
 
 ## Design principles
 
 | Principle | What it means in practice |
 |---|---|
 | **Reusable building blocks, not one-off apps** | Common capabilities (users, centres, sessions, attendance, tracking, notifications) are built once and shared by every programme and app. |
-| **Configuration before customisation** | Roles, admin levels, profile fields and rules are settings. A new programme rarely needs new code. |
+| **Configuration before customisation** | Programme, Roles, admin levels, profile fields and rules are configurable through API's. |
 | **Structured, blended learning** | Instructors, centres, batches, online and in-person sessions and attendance sit alongside self-paced courses. |
 | **Works where connectivity is poor** | Learners can use a mobile app, and learning progress is queued and synced when the connection returns. |
 | **Open and free** | There is no licence fee. Organisations install, adapt and extend Aurora themselves, and contribute back. |
@@ -42,7 +40,6 @@ Each organisation names roles, centres and groups in its own words. The building
 | Skilling provider | Trainee | Trainer | Centre head | Training centre | Cohort |
 | Large organisation | Employee | Trainer or manager | Branch head | Branch or office | Team |
 
-This documentation uses the words in the header row.
 
 ## How to read this documentation
 
