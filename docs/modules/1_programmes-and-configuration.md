@@ -9,7 +9,7 @@ One Aurora installation serves many programmes. Each programme shapes Aurora thr
 
 ## Overview
 
-A **programme** is a separate space on the installation: a project, a business unit or a partner. Programmes can be nested: a programme can have sub-programmes underneath.
+A **programme** is the top-level space on the installation: a project, a business unit or a partner. Every programme has at least one **sub-programme**, where the work happens. See [Key Concepts](../3_key-concepts.mdx).
 
 Each programme has its own:
 
@@ -27,7 +27,7 @@ Access can be restricted to a programme's members when needed.
 
 ### 1. Create and manage programmes
 
-- Create a programme with a name, description, image, ordering and parent (if nested).
+- Create a programme with a name, description, image and ordering, then create at least one sub-programme under it.
 - Set the programme's status: **active**, **inactive** or **archived**. Inactive and archived programmes are hidden from learners and cannot take new registrations.
 - Link the programme to its content setup: the content channel and the content categories (framework) it uses.
 - Choose the domains (web addresses) from which the programme is offered. A learner who opens that address sees only the programmes offered there.

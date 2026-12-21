@@ -40,14 +40,14 @@ Aurora is part of the Sunbird family of Digital Public Goods. It reuses Sunbird 
 <details>
 <summary>When should we choose Aurora rather than Sunbird ED?</summary>
 
-Choose Aurora when learning runs through centres, batches and instructors, with online and in-person classes and attendance, or when several programmes share one installation. Choose Sunbird ED for open, self-paced learning from a large content library. See [Choosing between Aurora, Sunbird ED and Sunbird Lern](./1_about.md#choosing-between-aurora-sunbird-ed-and-sunbird-lern).
+Both offer online, self-paced learning with courses, assessments and certificates. Choose Aurora when you also need instructors, batches, live or in-person classes and attendance, or several programmes on one installation. See [Aurora, Sunbird ED and Sunbird Lern](./1_about.md#aurora-sunbird-ed-and-sunbird-lern).
 
 </details>
 
 <details>
 <summary>What is not included in Aurora?</summary>
 
-Surveys and observations, video conferencing, school or HR management (fees, admissions, payroll) and course sales. See [What Aurora is not](./1_about.md#what-aurora-is-not).
+Video conferencing, school or HR management (fees, admissions, payroll) and course sales. See [What Aurora is not](./1_about.md#what-aurora-is-not).
 
 </details>
 

@@ -30,11 +30,11 @@ title: Glossary
 | **Learner** | The role that learns: signs up, learns, takes assessments and earns certificates. |
 | **Learning plan** | The topics a batch should cover for a subject or skill. |
 | **OTP** | One-time password, sent by SMS to verify a mobile number. |
-| **Programme** | A separate space on an Aurora installation, with its own users, content, structure and settings. |
+| **Programme** | The top-level space on an Aurora installation. It groups one or more sub-programmes and is offered on one or more domains. |
 | **Programme Admin** | The role that sets up a programme's structure, rules and users. |
 | **Question set** | A group of questions with marks, used as an assessment. |
 | **Reporting database** | The database built from Aurora's events, read by dashboard tools. |
 | **Session** | A scheduled online or in-person meeting of one or more batches. |
 | **Session attendance** | Whether a learner attended one session. |
-| **Sub-programme** | A programme nested under another programme, for example a regional or partner programme under a national one. |
+| **Sub-programme** | A space under a programme where the work happens, with its own users, roles, content, rules and branding. Every programme has at least one sub-programme. |
 | **Workspace** | The area of the admin portal where content is created, reviewed and published. |
