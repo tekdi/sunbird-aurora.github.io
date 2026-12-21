@@ -5,7 +5,7 @@ title: Capability Map
 
 # Capability Map
 
-Aurora's apps share one foundation: Sunbird's content and assessment services, Aurora's own services and a single reporting database. Each capability is described in detail in [Functional Modules](./modules/1_programmes-and-configuration.md).
+Each capability is described in detail in [Functional Modules](./modules/1_programmes-and-configuration.md).
 
 ## The apps
 
