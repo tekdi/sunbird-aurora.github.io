@@ -5,13 +5,13 @@ title: Programmes and Configuration
 
 # Programmes and Configuration
 
-One Aurora installation serves many programmes. Each programme shapes Aurora through settings rather than code.
+Each programme shapes Aurora through settings, changed through Aurora's APIs rather than in code.
 
 ## Overview
 
 A **programme** is the top-level space on the installation: a project, a business unit or a partner. Every programme has at least one **sub-programme**, where the work happens. See [Key Concepts](../3_key-concepts.mdx).
 
-Each programme has its own:
+Each sub-programme has its own:
 
 - profile fields (what is asked when someone registers or is added);
 - courses and content;
@@ -37,14 +37,14 @@ Access can be restricted to a programme's members when needed.
 - Add fields for users (per role), for centres and batches, and for batch membership.
 - **Field types:** text, number, single choice (radio), drop-down, multiple choice (checkbox), date, file and structured data.
 - **Field properties:** label, required, editable after creation, multi-select with a maximum number of selections, display order.
-- **Option lists:** fixed lists, or lists that depend on another field (for example, the district list depends on the selected region).
+- **Option lists:** fixed lists, or lists that depend on another field (for example, the district list depends on the selected state).
 - **Forms** arrange the fields for each purpose: registering a learner, adding an instructor, creating a centre, creating a batch.
 
 *Example:* a skilling programme asks for trade and years of experience; a school programme asks for grade.
 
 ### 3. Location hierarchy
 
-- The programme defines its own location levels and names them (for example region → district → town, or state → district → block → village).
+- The programme defines its own location levels and names them (for example state → district → block → village).
 - Each level is a list of places, each linked to its parent place.
 - Users and centres are tagged with their location. Admin area limits and reports use these tags.
 
@@ -56,7 +56,7 @@ Access can be restricted to a programme's members when needed.
 
 ### 5. Configurable programme rules
 
-Each programme sets its own rules. Admins change them in settings, without any code changes. Some of the rules a programme can configure:
+Each sub-programme sets its own rules. The Programme Admin changes them through the APIs, without code changes. Some of the rules a programme can configure:
 
 | Rule | What can be configured | Default |
 |---|---|---|
@@ -71,7 +71,7 @@ Every configurable setting, with its level and default, is listed in the [Config
 
 ### 6. Appearance and app behaviour
 
-Per programme (and per domain), the Programme Admin sets:
+The Programme Admin sets the following at whichever level suits: the programme, a sub-programme or a domain.
 
 - logo, images, colours, about text and contact details;
 - whether sign-up and sign-in are shown, and the landing page;
@@ -92,6 +92,6 @@ Per programme (and per domain), the Programme Admin sets:
 ## Business rules
 
 - Programme names are unique on the installation.
-- A user can belong to several programmes. Their status (active, inactive, pending approval, archived) is held per programme.
-- A role belongs to a programme or is shared across the installation.
+- A user can belong to several sub-programmes. Their status (active, pending, inactive, archived) is held per sub-programme.
+- A role is held within a sub-programme.
 - Everything a user does is recorded against the programme they are working in.

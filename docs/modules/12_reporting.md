@@ -44,10 +44,14 @@ Each programme's custom profile fields are available in reports without code cha
 ### 4. Access
 
 - Admins connect their dashboard tool to the reporting database.
-- Dashboards should apply the same area limits as the apps (for example a Regional Admin sees only their region).
+- Dashboards should apply the same area limits as the apps (for example an Area Admin sees only their area).
 
 ## Business rules
 
 - The reporting database is read-only for dashboards.
 - Reports keep history: archived users, moved learners and cancelled sessions remain visible in historical figures.
 - Personal data in reports follows the programme's data-protection policy.
+
+## Configuration
+
+None in Aurora. Dashboards, and the area limits they apply, are set up in the BI tool.

@@ -21,6 +21,7 @@ Aurora has a learner web portal and mobile app, an instructor portal and an admi
 - **Player:** plays every supported content type and assessments in one consistent player.
 - **Timetable:** upcoming online and in-person sessions for the learner's batches, with a join link for online sessions. Each session shows its learning-plan topics and the resources to open before and after it.
 - **Progress and certificates:** progress per course, certificates to view and download.
+- **Surveys:** survey forms to fill in.
 - **Notifications:** an in-app list, with unread count.
 - **Profile:** profile details, change password, language choice.
 - **Languages:** the interface is available in the languages the programme enables, including right-to-left scripts.
@@ -42,6 +43,7 @@ Aurora has a learner web portal and mobile app, an instructor portal and an admi
 - **Sessions:** a calendar of sessions; create, edit and cancel sessions (see [Sessions and Scheduling](./7_sessions-and-scheduling.md)).
 - **Attendance:** mark and correct attendance per session (see [Attendance](./9_attendance.md)).
 - **Learning plan:** follow and mark topics complete (see [Learning Plan](./8_learning-plan.md)).
+- **Observations:** observation checklists to fill in and submit.
 - **Assessments:** before-and-after tests, offline score entry and approval.
 - **Learner details:** each learner's attendance, progress and scores.
 - **Registration approvals:** for centre heads, a list of pending registrations in their area to approve or reject, with counts of registered, approved and rejected people (see [Users, Registration and Access](./2_users-registration-and-access.md#5-registration-approval)).

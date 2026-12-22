@@ -6,7 +6,7 @@ title: About Sunbird Aurora
 
 # About Sunbird Aurora
 
-Sunbird Aurora is a free, open-source platform for running learning programmes of any size. It brings content, assessments, centres and batches, sessions, attendance, progress and certificates together in one place. One installation can serve many programmes.
+Sunbird Aurora is a free, open-source platform for running learning programmes of any size. It brings content, assessments, centres and batches, sessions, attendance, progress and certificates together in one place, and one installation can serve many programmes (see [Key Concepts](./3_key-concepts.mdx)).
 
 ## What Aurora is
 
@@ -46,23 +46,13 @@ Aurora does not use Sunbird Lern. Users, batches, enrolment and progress are han
 
 [Sunbird ED](https://ed.sunbird.org) (its latest release is Sunbird Spark) is a ready-to-use learning platform with a web portal and apps. [Sunbird Lern](https://lern.sunbird.org) is a building block for user accounts, course batches, progress and certificates.
 
-**Like Sunbird ED, Aurora offers online learning:** a content library learners can browse, self-paced courses on the web and the Android app, progress saved offline, online assessments and automatic certificates.
-
-**Aurora also supports:**
-
-- learning organised through centres and batches, with instructors;
-- live online and in-person classes, with attendance captured automatically for online classes;
-- learning plans that instructors follow and mark complete;
-- paper tests, with marks entered by instructors;
-- several programmes on one installation, each with its own courses , roles and rules;
-- admins who manage only their own area;
-- a reporting database that any dashboard tool can read.
+Like Sunbird ED, Aurora offers online learning: a content library learners can browse, self-paced courses on the web and the Android app, progress saved offline, online assessments and automatic certificates. On top of that, it runs learning through centres, batches and instructors, with the services listed under [What Aurora adds](#what-aurora-adds).
 
 | If you need… | Consider |
 |---|---|
 | A ready-to-use learning platform for large-scale content discovery, distribution and self-paced learning, with support for courses, assessments, user engagement and digital credentials | **Sunbird ED** |
 | Reusable learning-management services such as user accounts, authentication, course batches, enrolment, progress tracking, groups and certificates to integrate into your own application | **Sunbird Lern** |
-| Structured, instructor-led learning through centres and batches, with scheduled online and in-person sessions, attendance and batch-level learning plans, alongside  online self-paced courses, assessments and certificates | **Sunbird Aurora** |
+| Structured, instructor-led learning through centres and batches, with scheduled online and in-person sessions, attendance and batch-level learning plans, alongside online self-paced courses, assessments and certificates | **Sunbird Aurora** |
 | Multiple independent learning programmes on a shared installation, each with its own courses, roles, configuration and area-based administrative access | **Sunbird Aurora** |
 
 ## Design principles
@@ -70,7 +60,7 @@ Aurora does not use Sunbird Lern. Users, batches, enrolment and progress are han
 | Principle | What it means in practice |
 |---|---|
 | **Reusable building blocks, not one-off apps** | Common capabilities (users, centres, sessions, attendance, tracking, notifications) are built once and shared by every programme and app. |
-| **Configuration before customisation** | Programme, Roles, admin levels, profile fields and rules are configurable through API's. |
+| **Configuration before customisation** | Programmes, roles, admin levels, profile fields and rules are configured through APIs, without code changes. |
 | **Structured, blended learning** | Instructors, centres, batches, online and in-person sessions and attendance sit alongside self-paced courses. |
 | **Works where connectivity is poor** | Learners can use a mobile app, and learning progress is queued and synced when the connection returns. |
 | **Open and free** | There is no licence fee. Programmes install, adapt and extend Aurora themselves, and contribute back. |
