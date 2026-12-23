@@ -37,7 +37,7 @@ This journey covers everything centre heads and instructors do for their batches
 
 **Bringing learners into the batch**
 
-1. They add learners to their batch, or review learners who registered themselves. Where the programme requires approval, the area admin or lead approves pending registrations. ([Users, Registration and Access](./modules/2_users-registration-and-access.md))
+1. They add learners to their batch, or review learners who registered themselves. Where the programme requires approval, the area admin or centre head approves pending registrations. ([Users, Registration and Access](./modules/2_users-registration-and-access.md))
 2. They assign each learner to a batch. Learners then see the courses assigned to that batch. ([Centres, Batches and Academic Years](./modules/3_centres-batches-and-academic-years.md))
 
 **Before learning starts**

@@ -5,7 +5,7 @@ title: Configuration Catalogue
 
 # Configuration Catalogue
 
-Everything a programme can change without writing code. The **Level** column says where the setting is held: the whole installation, or each programme.
+Every setting, and the level it is held at. Settings are changed through Aurora's APIs, without code changes.
 
 ## Identity and access
 
@@ -84,9 +84,9 @@ Everything a programme can change without writing code. The **Level** column say
 
 | Setting | Level | Default | Described in |
 |---|---|---|---|
-| Logo, images, colours | Programme | Aurora defaults | [Programmes](./modules/1_programmes-and-configuration.md#6-appearance-and-app-behaviour) |
-| About text and contact details | Programme | Empty | [Programmes](./modules/1_programmes-and-configuration.md#6-appearance-and-app-behaviour) |
-| Landing page, sign-up and sign-in buttons | Programme | Shown | [Programmes](./modules/1_programmes-and-configuration.md#6-appearance-and-app-behaviour) |
+| Logo, images, colours | Programme, sub-programme or domain | Aurora defaults | [Programmes](./modules/1_programmes-and-configuration.md#6-appearance-and-app-behaviour) |
+| About text and contact details | Programme, sub-programme or domain | Empty | [Programmes](./modules/1_programmes-and-configuration.md#6-appearance-and-app-behaviour) |
+| Landing page, sign-up and sign-in buttons | Programme, sub-programme or domain | Shown | [Programmes](./modules/1_programmes-and-configuration.md#6-appearance-and-app-behaviour) |
 | Learner app menu items | Programme | All | [Learning Apps](./modules/6_learning-apps.md) |
 | Interface languages | Installation | English | [Non-Functional](./8_non-functional-requirements.md#languages-and-accessibility) |
 | Time zone | Installation | Set at installation | [Non-Functional](./8_non-functional-requirements.md) |

@@ -9,7 +9,7 @@ A learning plan sets out the topics a batch should cover for a subject or skill.
 
 ## Overview
 
-**Who uses it:** Content Creators and Admins create plans in the admin portal. Instructors and Centre Heads follow them. Learners see the planned topics in their timetable. Admins track coverage.
+**Who uses it:** Content Creators and Content Reviewers create plans in the admin portal. Instructors and Centre Heads follow them. Learners see the planned topics in their timetable. Admins track coverage.
 
 ## Features
 
@@ -40,3 +40,7 @@ A learning plan sets out the topics a batch should cover for a subject or skill.
 - Topics can be marked complete out of order.
 - A plan can be updated during the year. Completion already recorded is kept.
 - Once a sub-topic is marked complete for a batch, it is locked: it can no longer be edited or removed from the plan.
+
+## Configuration
+
+None. Plans are matched to batches through the programme's content categories.
