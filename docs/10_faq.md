@@ -89,9 +89,9 @@ Yes. Programmes add their own profile fields and name their own location levels,
 </details>
 
 <details>
-<summary>Do we need developers to change settings?</summary>
+<summary>Do we need to change code to change settings?</summary>
 
-No. Roles, permissions, rules, forms and appearance are settings, not code. See the [Configuration Catalogue](./7_configuration-catalogue.md).
+No. Roles, permissions, rules, forms and appearance are settings, changed through Aurora's APIs. See the [Configuration Catalogue](./7_configuration-catalogue.md).
 
 </details>
 

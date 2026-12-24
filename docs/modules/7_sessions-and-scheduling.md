@@ -29,7 +29,11 @@ A **session** is a scheduled meeting of one or more batches. Each occurrence of 
 - Title, description, start and end time
 - The batches it is for
 - Subject and topics from the learning plan
+<<<<<<< HEAD
 - Status: draft, live, cancelled, completed
+=======
+- Status: draft, live, completed, cancelled
+>>>>>>> d2c4b992b31d97a0d0089b7aeae29231912805c8
 
 ### 3. Repeating sessions
 

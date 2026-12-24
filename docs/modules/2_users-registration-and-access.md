@@ -24,10 +24,10 @@ People join Aurora by registering themselves or by being added by someone else. 
 
 ### 2. Adding people
 
-- Instructors add learners to their batches. Centre heads add instructors. Admins add anyone within their area.
+- Instructors add learners to their batches. Centre heads add instructors. Admins add people within their area, as their role allows.
 - The form shown depends on the role being added (each role can have its own profile fields).
 - The platform suggests a unique username.
-- Login details are sent to the new user by SMS or email, using the programme's notification template.
+- Sign-in details are sent to the new user by SMS or email, using the programme's notification template.
 - An existing user can be added to another programme or given another role without creating a new account.
 
 ### 3. Sign-in
@@ -66,11 +66,10 @@ When a programme requires approval, new registrations wait as **Pending**.
 |---|---|
 | **Active** | Can sign in and use the programme |
 | **Pending** | Registered, waiting for approval (if the programme requires it) |
-| **Rejected** | Registration was reviewed and refused |
 | **Inactive** | Temporarily blocked from the programme |
 | **Archived** | Removed from the programme; history is kept for reporting |
 
-Status is held per programme, so a person can be active in one programme and archived in another.
+Status is held per sub-programme, so a person can be active in one sub-programme and archived in another.
 
 ## Workflow: learner self-registration
 

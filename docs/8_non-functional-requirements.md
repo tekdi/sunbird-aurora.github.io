@@ -21,9 +21,9 @@ How Aurora must behave, beyond what it does.
 
 ## Multi-tenancy
 
-- Every record belongs to a programme, and every query is limited to the programmes the user may see.
-- One programme's data, settings, templates and branding never appear in another programme.
-- A user's role and status are held per programme.
+- Every record belongs to a sub-programme, and every query is limited to the sub-programmes the user may see.
+- One sub-programme's data, settings and templates never appear in another.
+- A user's role and status are held per sub-programme.
 
 ## Performance and scale
 

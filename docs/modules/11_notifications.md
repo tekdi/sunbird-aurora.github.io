@@ -17,9 +17,9 @@ Aurora sends messages by SMS, email, push notification and in-app notification, 
 
 | Channel | Used for |
 |---|---|
-| **SMS** | OTPs, login details, short alerts |
-| **Email** | Login details, password reset, content review messages |
-| **Push** | Session reminders, alerts in the mobile app |
+| **SMS** | OTPs, sign-in details, short alerts |
+| **Email** | Sign-in details, password reset, content review messages |
+| **Push** | Session alerts in the mobile app |
 | **In-app** | A notification list inside the apps, with read and unread status |
 
 ### 2. Templates
@@ -39,7 +39,7 @@ Aurora sends messages by SMS, email, push notification and in-app notification, 
 | Event | Channels |
 |---|---|
 | OTP for registration or password reset | SMS |
-| Account created, with login details | SMS, Email |
+| Account created, with sign-in details | SMS, Email |
 | Password reset link or confirmation | Email, SMS |
 | Content submitted, published or sent back | Email |
 | Session scheduled, changed or cancelled | Push, In-app |
