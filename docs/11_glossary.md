@@ -18,7 +18,7 @@ title: Glossary
 | **Centre Head** | The role that manages one or more centres and their instructors. A centre head also reviews new registrations in their location area and approves or rejects them, from the instructor portal. |
 | **Certificate template** | The design used to produce a course's certificate. |
 | **Channel** | The content space a programme's content belongs to. |
-| **Content Creator / Reviewer** | The roles that build content and that review and publish it. |
+| **Content Creator / Reviewer** | The roles that build content and that review, publish and unpublish it. |
 | **Correction window** | How many days back attendance can be changed. |
 | **Course** | Content arranged into units and lessons, with assessments and an optional certificate. |
 | **Custom field** | A profile field a programme adds for users, centres, batches or memberships. |

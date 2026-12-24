@@ -70,11 +70,9 @@ The workspace is where creators and reviewers manage their work.
 4. The reviewer either:
    - **publishes** it, which makes it available to learners, or
    - **sends it back** with comments and reasons. The creator is notified and the content returns to draft.
-5. Published content can later be unpublished or retired.
-
 ## Business rules
 
-- Only reviewers can publish. A creator cannot publish their own work.
+- Only Content Reviewers can publish and unpublish content. A creator cannot publish their own work.
 - Creators can edit or delete only their own drafts.
 - Editing published content creates a new draft version. The live version stays available until the new one is published.
 - Content is visible only in the programmes whose channel it belongs to.

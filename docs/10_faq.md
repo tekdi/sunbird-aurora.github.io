@@ -174,7 +174,7 @@ Video (including YouTube links), audio, PDF and EPUB documents, web pages and HT
 <details>
 <summary>How is content checked before learners see it?</summary>
 
-Creators submit content for review, and nothing reaches learners until a reviewer publishes it. See [Content Creation and Publishing](./modules/4_content-creation-and-publishing.md).
+Creators submit content for review, and nothing reaches learners until a reviewer publishes it. Content Reviewers can publish and unpublish  content. See [Content Creation and Publishing](./modules/4_content-creation-and-publishing.md).
 
 </details>
 
