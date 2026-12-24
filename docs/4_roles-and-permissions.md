@@ -106,6 +106,7 @@ Everything an instructor can do, plus:
 - Previews content, courses and assessments as a learner would see them.
 - Sends items back with comments, or approves them.
 - Publishes approved items, which makes them available to learners.
+- Unpublishes (unlists) published items.
 
 ### Area Admin
 
